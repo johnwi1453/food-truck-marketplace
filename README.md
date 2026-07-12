@@ -1,4 +1,4 @@
-s# Food Truck Marketplace
+# Food Truck Marketplace
 
 A tool to help venues coordinate food truck scheduling. It replaces the
 current manual process of emailing, calling, and tracking cancellations by
